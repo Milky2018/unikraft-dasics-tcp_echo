@@ -1,0 +1,25 @@
+specification: v0.6
+
+name: tcp-echo
+
+unikraft:
+  source: /workspaces/ubuntu/unikraft
+  kconfig:
+    CONFIG_LIBUKDEBUG: 'y'
+    CONFIG_LIBUKDEBUG_PRINTK: 'y'
+    CONFIG_LIBDASICS: 'y'
+    CONFIG_LWIP: 'y'
+    CONFIG_LWIP_SOCKET: 'y'
+    CONFIG_LWIP_THREADS: 'y'
+    CONFIG_LWIP_UKNETDEV: 'y'
+    CONFIG_LIBUKSWRAND: 'y'
+    CONFIG_LIBUKSWRAND_DEVFS: 'y'
+    CONFIG_LIBUKSWRAND_MWC: 'y'
+
+libraries:
+  lwip:
+    version: "0.17.0"
+
+targets:
+  - platform: linuxu
+    architecture: riscv64

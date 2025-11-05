@@ -1,0 +1,10 @@
+# Build artifacts
+.unikraft/
+.config*
+build/
+*.o
+*.a
+*.dbg
+
+# Log files
+build.log

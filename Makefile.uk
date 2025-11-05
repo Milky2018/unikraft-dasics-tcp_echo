@@ -1,0 +1,4 @@
+$(eval $(call addlib,apptcpecho))
+
+APPTCPECHO_SRCS-y += $(APPTCPECHO_BASE)/main.c
+APPTCPECHO_SRCS-y += $(APPTCPECHO_BASE)/uk_random_stub.c
